@@ -1,0 +1,12 @@
+import { Injectable } from '@angular/core';
+
+@Injectable({
+  providedIn: 'root'
+})
+class UserService {
+
+  constructor() { }
+}
+
+
+export default UserService;

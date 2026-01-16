@@ -12,3 +12,11 @@
     background-color: antiquewhite;
     border-radius: 5px;
 }
+
+.page-col {
+    padding: 0;
+}
+
+.page {
+    padding: 0;
+}
