@@ -1,0 +1,28 @@
+.sidemenu{
+    padding: 1%;
+    width: 100%;
+}
+
+.sidemenunav {
+    padding: 1%;
+    width: 100%;
+}
+
+.sidemenuitem {
+    padding: 3px;
+    width: 100%;
+    
+}
+
+.logo {
+    margin: auto;
+    text-align: center;
+    color: blue;
+    font-size: 45px;
+}
+
+.logo-wrapper{
+    width: 100%;
+    align-items: center;
+    align-content: center;
+}

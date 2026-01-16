@@ -1,0 +1,14 @@
+.main {
+    
+    height: 98vh;
+    width: 98vw;
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+}
+
+.main-container{
+    width: 100vw !important;
+    height: 96vh;
+    background-color: antiquewhite;
+    border-radius: 5px;
+}
